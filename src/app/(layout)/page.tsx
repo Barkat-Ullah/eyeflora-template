@@ -1,10 +1,13 @@
 'use client';
+
+import HomeSection from "../components/HomeSection";
+
 const HomePage = () => {
   return (
-    <div>
-      <h1>Home</h1>
-    </div>
+    <main>
+      <HomeSection />
+    </main>
   );
 };
 
-export default HomePage;
+export default HomePage;
