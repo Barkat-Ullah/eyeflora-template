@@ -206,7 +206,7 @@ const Footer: React.FC = () => {
           {/* Copyright Branding */}
           <p className="text-white/80 text-center sm:text-left">
             © {new Date().getFullYear()}{" "}
-            <span className="font-semibold text-white">DesignToCodes</span>. All rights reserved.
+            <span className="font-semibold text-white">BarkatTOCodes</span>. All rights reserved.
           </p>
 
           {/* Policy Links */}

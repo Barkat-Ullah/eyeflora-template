@@ -4,6 +4,7 @@ import React from "react";
 import HeroSection from "./pages/HeroSection";
 import AboutSection from "./pages/AboutSection";
 import FeaturesSection from "./pages/FeaturesSection";
+import WhyEyeFloraSection from "./pages/WhyEyeFloraSection";
 import InfinitySlider from "./InfinitySlider";
 import NewsletterSection from "./NewsletterSection";
 
@@ -18,6 +19,9 @@ const HomeSection: React.FC = () => {
 
       {/* Features - Online Consultation Section */}
       <FeaturesSection />
+
+      {/* Why Choose Eyeflora Section */}
+      <WhyEyeFloraSection />
 
       {/* Infinity Image Slider */}
       <InfinitySlider />
