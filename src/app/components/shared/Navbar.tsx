@@ -271,6 +271,8 @@ const Navbar = () => {
                       alt="Eyeflora Logo"
                       width={130}
                       height={34}
+                      priority
+                      loading="eager"
                       className="h-7 w-auto object-contain"
                     />
                   </Link>

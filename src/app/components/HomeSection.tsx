@@ -6,6 +6,10 @@ import AboutSection from "./pages/AboutSection";
 import FeaturesSection from "./pages/FeaturesSection";
 import WhyEyeFloraSection from "./pages/WhyEyeFloraSection";
 import ServicesSection from "./pages/ServicesSection";
+import HowItWorks from "./pages/HowItWorks";
+import AppointmentSection from "./pages/AppointmentSection";
+import BlogSection from "./pages/BlogSection";
+import Faq from "./pages/Faq";
 import InfinitySlider from "./InfinitySlider";
 import NewsletterSection from "./NewsletterSection";
 
@@ -26,6 +30,18 @@ const HomeSection: React.FC = () => {
 
       {/* Services Section */}
       <ServicesSection />
+
+      {/* How It Works - 3 Step Process */}
+      <HowItWorks />
+
+      {/* Appointment CTA Banner */}
+      <AppointmentSection />
+
+      {/* Blog & Vision Insights Section */}
+      <BlogSection />
+
+      {/* Frequently Asked Questions Section */}
+      <Faq />
 
       {/* Infinity Image Slider */}
       <InfinitySlider />
