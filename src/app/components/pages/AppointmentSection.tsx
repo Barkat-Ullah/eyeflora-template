@@ -45,10 +45,10 @@ const AppointmentSection: React.FC = () => {
     >
       <div className="w-[calc(100%-24px)] sm:w-[calc(100%-40px)] xl:w-[calc(100%-60px)] 2xl:w-[calc(100%-256px)] max-w-[1400px] mx-auto">
         {/* Full-width CTA Card Container */}
-        <div className="relative bg-[#f4f7ee] rounded-[24px] sm:rounded-[32px] md:rounded-[40px] px-5 sm:px-8 md:px-12 py-10 sm:py-14 md:py-16 lg:py-20 border border-[#1b2b0d]/5 shadow-[0_12px_40px_rgba(27,43,13,0.04)] overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="relative bg-[#f4f7ee] rounded-[22px] sm:rounded-[32px] md:rounded-[40px] px-4 sm:px-8 md:px-12 py-8 sm:py-14 md:py-16 lg:py-20 border border-[#1b2b0d]/5 shadow-[0_12px_40px_rgba(27,43,13,0.04)] overflow-hidden w-full min-w-0">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center w-full min-w-0">
             {/* Left Column: 3 Stacked Images (Hidden on small mobile, visible sm+) */}
-            <div className="hidden sm:flex lg:col-span-3 flex-row lg:flex-col items-center justify-center gap-3 sm:gap-4 order-2 lg:order-1">
+            <div className="hidden sm:flex lg:col-span-3 flex-row lg:flex-col items-center justify-center gap-3 sm:gap-4 order-2 lg:order-1 w-full min-w-0">
               {leftImages.map((img, index) => (
                 <motion.div
                   key={index}
@@ -75,14 +75,14 @@ const AppointmentSection: React.FC = () => {
             </div>
 
             {/* Center Column: Main Call-To-Action Heading & Button */}
-            <div className="col-span-12 lg:col-span-6 flex flex-col items-center text-center space-y-4 sm:space-y-6 order-1 lg:order-2">
+            <div className="col-span-1 lg:col-span-6 flex flex-col items-center text-center space-y-3.5 sm:space-y-6 order-1 lg:order-2 w-full min-w-0">
               {/* Title */}
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.55, ease: "easeOut" }}
-                className="font-primary text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[52px] font-bold text-[#1b2b0d] tracking-tight leading-[1.12] break-words"
+                className="font-primary text-2xl sm:text-3xl md:text-4xl lg:text-[46px] xl:text-[52px] font-bold text-[#1b2b0d] tracking-tight leading-[1.15] break-words w-full"
               >
                 Book Your Eye Check Today
               </motion.h2>
@@ -93,7 +93,7 @@ const AppointmentSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.55, delay: 0.1, ease: "easeOut" }}
-                className="font-primary text-sm sm:text-base md:text-lg text-[#3e433a] leading-relaxed max-w-lg break-words"
+                className="font-primary text-xs sm:text-base md:text-lg text-[#3e433a] leading-relaxed max-w-lg break-words w-full"
               >
                 Your vision deserves expert care. Schedule an appointment with
                 Eyeflora and experience gentle, personalized eye care.
@@ -105,7 +105,7 @@ const AppointmentSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.55, delay: 0.2, ease: "easeOut" }}
-                className="pt-2 sm:pt-4 w-full sm:w-auto"
+                className="pt-1 sm:pt-4 w-full sm:w-auto"
               >
                 <motion.div
                   whileHover={{ scale: 1.03 }}
@@ -115,12 +115,12 @@ const AppointmentSection: React.FC = () => {
                 >
                   <Link
                     href="/contact"
-                    className="relative group overflow-hidden inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 sm:px-9 py-3.5 sm:py-4 text-base sm:text-lg font-semibold font-primary text-[#1b2b0d] bg-[#9fec5a] border border-[#9fec5a] rounded-full transition-all duration-300 hover:text-white hover:border-[#1b2b0d] shadow-[0_6px_20px_rgba(159,236,90,0.3)] hover:shadow-lg cursor-pointer text-center"
+                    className="relative group overflow-hidden inline-flex items-center justify-center gap-1.5 sm:gap-2 w-full sm:w-auto px-5 sm:px-9 py-3 sm:py-4 text-sm sm:text-base md:text-lg font-semibold font-primary text-[#1b2b0d] bg-[#9fec5a] border border-[#9fec5a] rounded-full transition-all duration-300 hover:text-white hover:border-[#1b2b0d] shadow-[0_6px_20px_rgba(159,236,90,0.3)] hover:shadow-lg cursor-pointer text-center"
                   >
                     {/* Dark green sliding hover layer */}
                     <span className="absolute inset-0 bg-[#1b2b0d] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out rounded-full" />
 
-                    <span className="relative z-10 flex items-center justify-center gap-2">
+                    <span className="relative z-10 flex items-center justify-center gap-1.5 sm:gap-2">
                       Book an Appointment
                       <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
@@ -130,7 +130,7 @@ const AppointmentSection: React.FC = () => {
             </div>
 
             {/* Right Column: 3 Stacked Images (Hidden on small mobile, visible sm+) */}
-            <div className="hidden sm:flex lg:col-span-3 flex-row lg:flex-col items-center justify-center gap-3 sm:gap-4 order-3">
+            <div className="hidden sm:flex lg:col-span-3 flex-row lg:flex-col items-center justify-center gap-3 sm:gap-4 order-3 w-full min-w-0">
               {rightImages.map((img, index) => (
                 <motion.div
                   key={index}

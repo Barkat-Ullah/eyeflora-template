@@ -148,14 +148,14 @@ const HeroSection: React.FC = () => {
                 </div>
 
                 {/* Top Row: Count & Label */}
-                <div className="grid grid-cols-12 items-center gap-4">
-                  <div className="col-span-5 sm:col-span-5 flex items-baseline">
+                <div className="flex items-center gap-3 sm:gap-4 w-full min-w-0">
+                  <div className="flex-shrink-0 flex items-baseline">
                     <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold font-primary text-white tracking-tight leading-none">
                       <AnimatedCounter target={80} />K+
                     </h2>
                   </div>
-                  <div className="col-span-7 sm:col-span-7">
-                    <p className="font-primary text-[#f4f7ee]/85 text-xs sm:text-sm leading-snug font-normal">
+                  <div className="flex-1 min-w-0">
+                    <p className="font-primary text-[#f4f7ee]/85 text-xs sm:text-sm leading-snug font-normal break-words">
                       Cured satisfied patients around the globe
                     </p>
                   </div>

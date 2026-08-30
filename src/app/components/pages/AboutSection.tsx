@@ -31,9 +31,9 @@ const AboutSection: React.FC = () => {
         />
 
         {/* 2-Column Content Grid */}
-        <div className="grid grid-cols-12 gap-6 sm:gap-8 lg:gap-12 xl:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 xl:gap-16 items-center w-full min-w-0">
           {/* Left Column: Details, Bullets, and CTA */}
-          <div className="col-span-12 lg:col-span-6 flex flex-col items-start text-left space-y-5 sm:space-y-6 md:space-y-7">
+          <div className="col-span-1 lg:col-span-6 flex flex-col items-start text-left space-y-5 sm:space-y-6 md:space-y-7 w-full min-w-0">
             {/* Descriptive Body Paragraphs */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -124,7 +124,7 @@ const AboutSection: React.FC = () => {
           </div>
 
           {/* Right Column: Autoplaying Looped Video Showcase */}
-          <div className="col-span-12 lg:col-span-6 mt-2 lg:mt-0">
+          <div className="col-span-1 lg:col-span-6 mt-2 lg:mt-0 w-full min-w-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.96 }}
               whileInView={{ opacity: 1, scale: 1 }}

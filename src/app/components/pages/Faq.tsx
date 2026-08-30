@@ -73,9 +73,9 @@ const Faq: React.FC = () => {
         />
 
         {/* 2-Column Grid: Visual + Accordion */}
-        <div className="grid grid-cols-12 gap-8 lg:gap-10 xl:gap-14 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-14 items-start w-full min-w-0">
           {/* Left Column: Clinical Doctor Image */}
-          <div className="col-span-12 lg:col-span-5 flex justify-center">
+          <div className="col-span-1 lg:col-span-5 flex justify-center w-full min-w-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.96 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -96,7 +96,7 @@ const Faq: React.FC = () => {
           </div>
 
           {/* Right Column: Interactive Accordion */}
-          <div className="col-span-12 lg:col-span-7 flex flex-col space-y-3.5 sm:space-y-4">
+          <div className="col-span-1 lg:col-span-7 flex flex-col space-y-3.5 sm:space-y-4 w-full min-w-0">
             {faqs.map((faq, index) => {
               const isOpen = openIndex === index;
 

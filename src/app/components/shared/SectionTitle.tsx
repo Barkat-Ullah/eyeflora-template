@@ -88,10 +88,10 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
 
   return (
     <div
-      className={`grid grid-cols-12 gap-4 sm:gap-6 lg:gap-8 items-end mb-8 sm:mb-10 md:mb-14 xl:mb-16 text-left ${className}`}
+      className={`grid grid-cols-1 lg:grid-cols-12 gap-3 sm:gap-6 lg:gap-8 items-end mb-8 sm:mb-10 md:mb-14 xl:mb-16 text-left w-full min-w-0 ${className}`}
     >
       {/* Left Column: Subtitle + Main Heading */}
-      <div className="col-span-12 lg:col-span-6 flex flex-col items-start space-y-2.5 sm:space-y-3 md:space-y-4">
+      <div className="col-span-1 lg:col-span-6 flex flex-col items-start space-y-2 sm:space-y-3 md:space-y-4 min-w-0 w-full">
         {/* Subtitle Badge with Flower Icon */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
@@ -123,7 +123,7 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.55, delay: 0.1, ease: "easeOut" }}
-          className={`font-primary text-2xl sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] font-bold tracking-tight leading-[1.12] break-words ${
+          className={`font-primary text-2xl sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] font-bold tracking-tight leading-[1.14] break-words w-full ${
             isDark ? "text-white" : "text-[#1b2b0d]"
           }`}
         >
@@ -133,13 +133,13 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
 
       {/* Right Column: Description Paragraph */}
       {description && (
-        <div className="col-span-12 lg:col-span-6 flex items-end">
+        <div className="col-span-1 lg:col-span-6 flex items-end min-w-0 w-full">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.55, delay: 0.15, ease: "easeOut" }}
-            className={`font-primary text-sm sm:text-base md:text-lg lg:text-xl font-normal leading-relaxed break-words ${
+            className={`font-primary text-sm sm:text-base md:text-lg lg:text-xl font-normal leading-relaxed break-words w-full ${
               isDark ? "text-white/80" : "text-[#3e433a]"
             }`}
           >

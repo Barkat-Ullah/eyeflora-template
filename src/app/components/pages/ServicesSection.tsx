@@ -67,9 +67,9 @@ const ServicesSection: React.FC = () => {
         />
 
         {/* 2-Column Content Layout */}
-        <div className="grid grid-cols-12 gap-8 lg:gap-10 xl:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-14 items-center w-full min-w-0">
           {/* Left Column: Clinical Slit-lamp Examination Visual */}
-          <div className="col-span-12 lg:col-span-6 flex justify-center">
+          <div className="col-span-1 lg:col-span-6 flex justify-center w-full min-w-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.96 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -90,7 +90,7 @@ const ServicesSection: React.FC = () => {
           </div>
 
           {/* Right Column: Interactive Services List */}
-          <div className="col-span-12 lg:col-span-6">
+          <div className="col-span-1 lg:col-span-6 w-full min-w-0">
             <motion.div
               initial="hidden"
               whileInView="visible"
@@ -102,7 +102,7 @@ const ServicesSection: React.FC = () => {
                   transition: { staggerChildren: 0.07, delayChildren: 0.1 },
                 },
               }}
-              className="flex flex-col divide-y divide-[#1b2b0d]/10"
+              className="flex flex-col divide-y divide-[#1b2b0d]/10 w-full min-w-0"
             >
               {servicesList.map((service) => (
                 <motion.div
