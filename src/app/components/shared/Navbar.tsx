@@ -73,6 +73,9 @@ const Navbar = () => {
     if (href === "/") {
       return pathname === "/" || pathname === "";
     }
+    if (href === "/aboutus" || href === "/about") {
+      return pathname === "/aboutus" || pathname === "/about";
+    }
     return pathname.startsWith(href);
   };
 

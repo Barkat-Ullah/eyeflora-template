@@ -65,7 +65,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="w-full flex flex-col">
+    <div className="w-full flex flex-col mt-4">
       {/* Global Page Hero Banner */}
       <PageHeroBanner
         title="Contact Us"

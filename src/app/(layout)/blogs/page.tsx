@@ -8,7 +8,7 @@ import NewsletterSection from "@/app/components/NewsletterSection";
 
 export default function BlogsPage() {
   return (
-    <div className="w-full flex flex-col">
+    <div className="w-full flex flex-col mt-4">
       {/* Global Page Hero Banner */}
       <PageHeroBanner
         title="Our Blogs"

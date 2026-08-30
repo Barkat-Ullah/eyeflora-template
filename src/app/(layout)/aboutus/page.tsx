@@ -2,16 +2,17 @@
 
 import React from "react";
 import PageHeroBanner from "@/app/components/shared/PageHeroBanner";
-import AboutSection from "@/app/components/pages/AboutSection";
-import WhyEyeFloraSection from "@/app/components/pages/WhyEyeFloraSection";
-import HowItWorks from "@/app/components/pages/HowItWorks";
-import AppointmentSection from "@/app/components/pages/AppointmentSection";
+import AboutHeroDetailSection from "@/app/components/pages/about/AboutHeroDetailSection";
+import AboutMissionSection from "@/app/components/pages/about/AboutMissionSection";
+import AboutWhyDifferentSection from "@/app/components/pages/about/AboutWhyDifferentSection";
+import AboutTeamSection from "@/app/components/pages/about/AboutTeamSection";
+import AboutTestimonialSection from "@/app/components/pages/about/AboutTestimonialSection";
 import InfinitySlider from "@/app/components/InfinitySlider";
 import NewsletterSection from "@/app/components/NewsletterSection";
 
 export default function AboutUsPage() {
   return (
-    <div className="w-full flex flex-col">
+    <div className="w-full flex flex-col mt-4">
       {/* Global Page Hero Banner */}
       <PageHeroBanner
         title="About Us"
@@ -19,22 +20,23 @@ export default function AboutUsPage() {
         imageAlt="About Eyeflora Eye Care Clinic"
       />
 
-      {/* About Section */}
-      <AboutSection />
+      {/* Section 1: Thoughtful Eye Care, Designed Around You */}
+      <AboutHeroDetailSection />
 
-      {/* Why Choose Eyeflora Section */}
-      <WhyEyeFloraSection />
+      {/* Section 2: Caring for Vision, Building Confidence */}
+      <AboutMissionSection />
 
-      {/* How It Works - 3 Step Process */}
-      <HowItWorks />
+      {/* Section 3: What Makes Eyeflora Truly Different */}
+      <AboutWhyDifferentSection />
 
-      {/* Appointment CTA Banner */}
-      <AppointmentSection />
+      {/* Section 4: Experts Dedicated to Your Vision (Team) */}
+      <AboutTeamSection />
 
-      {/* Infinity Image Slider */}
+      {/* Section 5: What Our Patients Say (Testimonials) */}
+      <AboutTestimonialSection />
+
+      {/* Shared Bottom Slider & Newsletter */}
       <InfinitySlider />
-
-      {/* Newsletter Signup Section */}
       <NewsletterSection />
     </div>
   );
