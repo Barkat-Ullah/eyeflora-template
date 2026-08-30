@@ -75,7 +75,7 @@ const Footer: React.FC = () => {
   return (
     <footer className="w-full bg-[#f4f7ee] border-t border-[#1b2b0d]/10">
       {/* Top 4-Column Section */}
-      <div className="max-w-[1400px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-16 pt-16 pb-14 md:pt-20 md:pb-16">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 pt-12 pb-10 sm:pt-16 sm:pb-14 md:pt-20 md:pb-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 xl:gap-12">
           
           {/* Column 1: Brand (Span 4 on large screens) */}
@@ -201,31 +201,31 @@ const Footer: React.FC = () => {
       </div>
 
       {/* Bottom Bar with dark green background */}
-      <div className="w-full bg-[#1b2b0d] text-white/90 py-5 px-6 sm:px-8 lg:px-12 xl:px-16 border-t border-white/10">
-        <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm sm:text-base font-primary">
+      <div className="w-full bg-[#1b2b0d] text-white/90 py-5 sm:py-6 px-4 sm:px-8 lg:px-12 xl:px-16 border-t border-white/10">
+        <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs sm:text-sm md:text-base font-primary">
           {/* Copyright Branding */}
-          <p className="text-white/80 text-center sm:text-left">
+          <p className="text-white/80 text-center sm:text-left text-xs sm:text-sm md:text-base leading-relaxed">
             © {new Date().getFullYear()}{" "}
             <span className="font-semibold text-white">BarkatTOCodes</span>. All rights reserved.
           </p>
 
           {/* Policy Links */}
-          <div className="flex items-center gap-6 sm:gap-8 text-white/80">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 md:gap-x-8 gap-y-1.5 text-white/80 text-xs sm:text-sm md:text-base">
             <Link
               href="/terms"
-              className="hover:text-[#9fec5a] transition-colors duration-200"
+              className="hover:text-[#9fec5a] transition-colors duration-200 whitespace-nowrap"
             >
               Terms of Service
             </Link>
             <Link
               href="/cookies"
-              className="hover:text-[#9fec5a] transition-colors duration-200"
+              className="hover:text-[#9fec5a] transition-colors duration-200 whitespace-nowrap"
             >
               Cookies
             </Link>
             <Link
               href="/privacy"
-              className="hover:text-[#9fec5a] transition-colors duration-200"
+              className="hover:text-[#9fec5a] transition-colors duration-200 whitespace-nowrap"
             >
               Privacy Policy
             </Link>

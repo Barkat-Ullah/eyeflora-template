@@ -15,7 +15,7 @@ export default function NotFound() {
       <Navbar />
 
       {/* Main 404 Content */}
-      <main className="flex-1 flex items-center justify-center py-12 sm:py-16 md:py-20">
+      <main className="flex-1 flex items-center justify-center pt-24 pb-12 sm:pt-28 sm:pb-16 md:pt-32 md:pb-20">
         <div className="w-[calc(100%-24px)] sm:w-[calc(100%-40px)] xl:w-[calc(100%-60px)] 2xl:w-[calc(100%-256px)] max-w-[1000px] mx-auto text-center">
           <div className="relative bg-[#f4f7ee] rounded-[24px] sm:rounded-[36px] md:rounded-[44px] px-5 sm:px-10 md:px-16 py-12 sm:py-16 md:py-20 border border-[#1b2b0d]/5 shadow-[0_16px_50px_rgba(27,43,13,0.05)] overflow-hidden">
             {/* Background Subtle Watermark */}

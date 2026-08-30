@@ -87,10 +87,10 @@ const Navbar = () => {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         id="navbar"
-        className={`sticky top-3 sm:top-5 z-40 mx-auto w-[calc(100%-24px)] sm:w-[calc(100%-40px)] xl:w-[calc(100%-60px)] 2xl:w-[calc(100%-256px)] max-w-[1400px] bg-[#f4f7ee] border border-[#1b2b0d]/10 rounded-full transition-all duration-300 ${
+        className={`fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-24px)] sm:w-[calc(100%-40px)] xl:w-[calc(100%-60px)] 2xl:w-[calc(100%-256px)] max-w-[1400px] bg-[#f4f7ee]/95 backdrop-blur-md border border-[#1b2b0d]/10 rounded-full transition-all duration-300 ${
           isScrolled
-            ? "shadow-[0_8px_30px_rgba(27,43,13,0.12)] backdrop-blur-md"
-            : "shadow-[0_4px_20px_rgba(27,43,13,0.04)]"
+            ? "shadow-[0_12px_36px_rgba(27,43,13,0.14)] bg-[#f4f7ee]/98 border-[#1b2b0d]/15"
+            : "shadow-[0_4px_20px_rgba(27,43,13,0.06)]"
         }`}
       >
         <div className="px-3 sm:px-6 md:px-7 py-2.5 sm:py-3 md:py-3.5 flex items-center justify-between w-full">
