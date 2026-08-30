@@ -82,7 +82,7 @@ const HeroSection: React.FC = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.1, ease: "easeOut" }}
-                className="text-4xl sm:text-5xl md:text-6xl lg:text-[62px] xl:text-[74px] 2xl:text-[84px] font-bold font-primary text-white tracking-tight leading-[1.06]"
+                className="text-2xl md:text-6xl lg:text-[62px] xl:text-[74px] 2xl:text-[84px] font-bold font-primary text-white tracking-tight leading-[1.06]"
               >
                 Care That Helps <br />
                 Your <span className="text-[#9fec5a]">Vision</span> <br />
