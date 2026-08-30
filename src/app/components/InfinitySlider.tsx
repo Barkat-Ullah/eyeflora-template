@@ -124,7 +124,6 @@ const InfinitySlider: React.FC = () => {
                 fill
                 sizes="(max-width: 640px) 200px, (max-width: 768px) 240px, (max-width: 1024px) 270px, 290px"
                 className="object-cover transition-transform duration-500 hover:scale-110"
-                priority={index < 4}
               />
 
               {/* Gentle bottom gradient overlay */}

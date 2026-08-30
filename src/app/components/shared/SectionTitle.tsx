@@ -88,28 +88,28 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
 
   return (
     <div
-      className={`grid grid-cols-12 gap-6 lg:gap-8 items-end mb-10 sm:mb-12 md:mb-14 xl:mb-16 text-center md:text-left ${className}`}
+      className={`grid grid-cols-12 gap-4 sm:gap-6 lg:gap-8 items-end mb-8 sm:mb-10 md:mb-14 xl:mb-16 text-left ${className}`}
     >
       {/* Left Column: Subtitle + Main Heading */}
-      <div className="col-span-12 lg:col-span-6 flex flex-col items-center md:items-start space-y-3 sm:space-y-4">
+      <div className="col-span-12 lg:col-span-6 flex flex-col items-start space-y-2.5 sm:space-y-3 md:space-y-4">
         {/* Subtitle Badge with Flower Icon */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-          className="flex items-center justify-center md:justify-start gap-2 select-none"
+          className="flex items-center justify-start gap-2 select-none"
         >
           <Image
             src={iconSrc}
             alt=""
             width={24}
             height={24}
-            className="w-5 h-5 sm:w-6 sm:h-6 object-contain"
+            className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 object-contain flex-shrink-0"
             aria-hidden="true"
           />
           <span
-            className={`font-primary text-sm sm:text-base font-semibold tracking-wide ${
+            className={`font-primary text-xs sm:text-sm md:text-base font-semibold tracking-wide ${
               isDark ? "text-[#9fec5a]" : "text-[#1b2b0d]"
             }`}
           >
@@ -123,7 +123,7 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.55, delay: 0.1, ease: "easeOut" }}
-          className={`font-primary text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] font-bold tracking-tight leading-[1.12] ${
+          className={`font-primary text-2xl sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] font-bold tracking-tight leading-[1.12] break-words ${
             isDark ? "text-white" : "text-[#1b2b0d]"
           }`}
         >
@@ -139,7 +139,7 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.55, delay: 0.15, ease: "easeOut" }}
-            className={`font-primary text-base sm:text-lg md:text-xl font-normal leading-relaxed ${
+            className={`font-primary text-sm sm:text-base md:text-lg lg:text-xl font-normal leading-relaxed break-words ${
               isDark ? "text-white/80" : "text-[#3e433a]"
             }`}
           >
